@@ -56,4 +56,12 @@
 
 <sub>Also: <a href="https://github.com/notniri/triage">triage</a> · <a href="https://github.com/notniri/sincefetch">sincefetch</a> · <a href="https://github.com/notniri/velum">velum</a></sub>
 
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/notniri/notniri/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/notniri/notniri/output/github-snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/notniri/notniri/output/github-snake-dark.svg" width="100%" />
+</picture>
+
 </div>
