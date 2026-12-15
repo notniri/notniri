@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="136" viewBox="0 0 440 136" role="img" aria-label="Web &amp; Desktop">
+  <defs>
+    <linearGradient id="g_stack-web.svg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF66A8"/>
+      <stop offset="100%" stop-color="#18B8FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="439" height="135" rx="14" fill="#0D1017" stroke="#222738"/>
+  <rect x="24" y="22" width="4" height="18" rx="2" fill="url(#g_stack-web.svg)"/>
+  <text x="36" y="36" fill="#F2F4FB" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Web &amp; Desktop</text>
+  <rect x="24" y="62" width="64" height="26" rx="8" fill="#161925" stroke="#262B3D" stroke-width="1"/><text x="56.0" y="79" text-anchor="middle" fill="#D7DCEB" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">React</text><rect x="96" y="62" width="80" height="26" rx="8" fill="#161925" stroke="#262B3D" stroke-width="1"/><text x="136.0" y="79" text-anchor="middle" fill="#D7DCEB" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">Next.js</text><rect x="184" y="62" width="80" height="26" rx="8" fill="#161925" stroke="#262B3D" stroke-width="1"/><text x="224.0" y="79" text-anchor="middle" fill="#D7DCEB" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">Node.js</text><rect x="272" y="62" width="88" height="26" rx="8" fill="#161925" stroke="#262B3D" stroke-width="1"/><text x="316.0" y="79" text-anchor="middle" fill="#D7DCEB" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">Qt / QML</text>
+</svg>

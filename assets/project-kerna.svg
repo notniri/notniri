@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="128" viewBox="0 0 440 128" role="img" aria-label="kerna">
+  <defs>
+    <linearGradient id="pg_project-kerna.svg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#18B8FF"/>
+    </linearGradient>
+    <clipPath id="clip_project_kerna"><rect x="0.5" y="0.5" width="439" height="127" rx="14"/></clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="439" height="127" rx="14" fill="#0D1017" stroke="#222738"/>
+  <rect x="0" y="0" width="440" height="3" fill="url(#pg_project-kerna.svg)" opacity="0.9" clip-path="url(#clip_project_kerna)"/>
+  
+  <text x="24" y="39" fill="#F2F4FB" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600">kerna</text>
+  <rect x="362" y="22" width="56" height="22" rx="11" fill="#171B29" stroke="#2A3045"/>
+  <text x="390.0" y="37" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">Go</text>
+  <text x="24" y="74" fill="#A9B2C7" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Calm, read-only terminal tool that explains why</text>
+  <text x="24" y="96" fill="#A9B2C7" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">a Linux system is slow, hot, or draining battery.</text>
+</svg>
