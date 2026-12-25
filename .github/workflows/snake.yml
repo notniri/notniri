@@ -16,7 +16,7 @@ jobs:
       - name: Generate Kurumi-themed contribution snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: notniri
+          github_user_name: 0xniri
           outputs: |
             dist/github-snake.svg?palette=github-light&color_snake=0284c7&color_dots=ebedf0,ffd6e7,ff9ec4,ff6ba6,ff4d94
             dist/github-snake-dark.svg?palette=github-dark&color_snake=18b8ff&color_dots=161b22,3b1d36,7a2657,c93678,ff4d94
